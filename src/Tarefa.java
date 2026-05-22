@@ -6,7 +6,6 @@ public class Tarefa {
         this.nome = nome;
         this.concluida = false;
     }
-
     public void mostrar(int indice) {
         String status;
         if (concluida) {
@@ -14,10 +13,8 @@ public class Tarefa {
         } else {
             status = "[Pendente]";
         }
-
         System.out.println(indice + " - " + nome + " " + status);
     }
-
     public String getNome() {
         return nome;
     }
